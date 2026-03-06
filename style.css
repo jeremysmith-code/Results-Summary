@@ -1,0 +1,139 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #ecf2ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  display: flex;
+  border-radius: 25px;
+  width: 700px;
+}
+.title {
+  opacity: 0.5;
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+div#result {
+  background-color: #4b36f3;
+  color: white;
+  padding: 40px 30px;
+  width: 50%;
+  text-align: center;
+  border-top-left-radius: 15px;
+  border-bottom-left-radius: 15px;
+}
+
+div#result p.score-circle {
+  background-color: #4927d3;
+  border-radius: 50%;
+  padding: 50px;
+  width: 160px;
+  margin: auto;
+  height: 160px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.score-circle .big {
+  font-size: 50px;
+}
+.score-circle span:nth-child(2) {
+  opacity: 0.6;
+}
+
+p.comment {
+  font-size: 35px;
+  margin-top: 40px;
+  font-weight: bolder;
+}
+
+p.description {
+  opacity: 0.9;
+  margin-top: 40px;
+}
+div#summary {
+  background-color: white;
+  width: 50%;
+  padding: 40px;
+}
+
+.summary h1 {
+  margin-bottom: 25px;
+  font-size: 10px;
+}
+
+#summary {
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.reaction {
+  background-color: #fff6f7;
+  color: rgb(208, 34, 34);
+  padding: 20px;
+  border-radius: 8px;
+  font-size: 20px;
+}
+
+.memory {
+  background-color: #fffaf4;
+  color: rgb(254, 254, 6);
+  padding: 20px;
+  border-radius: 8px;
+  font-size: 20px;
+}
+
+.verbal {
+  background-color: #f2fdf9;
+  color: rgb(117, 210, 117);
+  padding: 20px;
+  border-radius: 8px;
+  font-size: 20px;
+}
+
+.visual {
+  background-color: #f4f4fe;
+  color: rgb(14, 14, 78);
+  padding: 20px;
+  border-radius: 8px;
+  font-size: 20px;
+}
+img {
+  width: 20px;
+  height: 20px;
+  text-align: left;
+}
+
+p span:nth-child(2) {
+  text-align: right;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 30px;
+  background-color: #484e60;
+  color: white;
+  font-size: 15px;
+  margin-top: 10px;
+}
